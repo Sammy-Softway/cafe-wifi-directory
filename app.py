@@ -21,6 +21,8 @@ app.config["SECRET_KEY"] = TOP_SECRET_KEY
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///cafes.db"
 
 db.init_app(app)
+with app.app_context():
+    db.create_all()
 bootstrap = Bootstrap5(app)
 csrf = CSRFProtect(app)
 
