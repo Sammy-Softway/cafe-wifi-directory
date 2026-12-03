@@ -50,8 +50,8 @@ cafe-website/
 
 1. **Clone the repository and navigate into the project folder:**
    ```bash
-   git clone https://github.com/Sammy-Softway/web-dev-showcase.git
-   cd cafe-website
+   git clone https://github.com/Sammy-Softway/cafe-wifi-directory.git
+   cd cafe-wifi-directory
    ```
 
 2. **Create and activate a virtual environment:**

@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite local database (if you don't want local test edits pushed)
+instance/
+
+# IDE settings
+.idea/
+.vscode/
